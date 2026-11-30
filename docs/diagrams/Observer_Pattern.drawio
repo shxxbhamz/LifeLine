@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="FbbbjcYVzsOnYzrv4zRv">
+    <mxGraphModel dx="1200" dy="667" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=14;fontFamily=Times New Roman;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;EmergencyObserver&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ update(&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;emergency_request: EmergencyRequests,&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;request_matches: List&amp;lt;RequestMatches&amp;gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;): Dict&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="320" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-5" edge="1" parent="1" source="euM8jQsn7YFBZZgSCgc0-2" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=Times New Roman;fontSize=14;" target="euM8jQsn7YFBZZgSCgc0-29" value="">
+          <mxGeometry relative="1" width="160" x="-0.1632" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="180" />
+            </Array>
+            <mxPoint x="540" y="170" as="sourcePoint" />
+            <mxPoint x="835.0000000000002" y="310.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=14;" value="update()" vertex="1">
+          <mxGeometry height="30" width="60" x="605" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-28" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=14;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DonorNotificationListener&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ update(&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;emergency_request:EmergencyRequests,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;request_matches: List&amp;lt;RequestMatches&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;): Dict&lt;/p&gt;" vertex="1">
+          <mxGeometry height="135" width="270" x="310" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-41" edge="1" parent="1" source="euM8jQsn7YFBZZgSCgc0-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curveGeometry=1;curved=1;" target="euM8jQsn7YFBZZgSCgc0-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-29" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=14;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;EmergencyBroadcastManager&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-&amp;nbsp; _observers: List&amp;lt;EmergencyObserver&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+__init__(): None&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ attach(observer: EmergencyObserver): None&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ detach(observer: EmergencyObserver): None&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ notify(&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;emergency_request:EmergencyRequests,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;request_matches: List&amp;lt;RequestMatches&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;): List&amp;lt;Dict&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="195" width="280" x="690" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-30" edge="1" parent="1" source="euM8jQsn7YFBZZgSCgc0-28" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.545;exitY=0.013;exitDx=0;exitDy=0;exitPerimeter=0;fontFamily=Times New Roman;fontSize=14;" target="euM8jQsn7YFBZZgSCgc0-2" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="370" y="290" as="sourcePoint" />
+            <mxPoint x="530" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2;fontFamily=Times New Roman;fontSize=14;" value="realizes" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2;fontFamily=Times New Roman;fontSize=14;" value="isObserved" vertex="1">
+          <mxGeometry height="30" width="60" x="690" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=18;labelBorderColor=default;" value="Observer Pattern Class Diagram in LifeLine" vertex="1">
+          <mxGeometry height="30" width="335" x="467.5" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontFamily=Times New Roman;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="790" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="euM8jQsn7YFBZZgSCgc0-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontFamily=Times New Roman;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="600" y="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
